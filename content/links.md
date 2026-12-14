@@ -387,6 +387,8 @@ Official courses and other learning resources, mostly focused on working with co
 - [Tool to find public files in Google Drive](https://www.dedigger.com)
 - [Tool to find a username on even more socials](https://github.com/sherlock-project/sherlock)
 - [Enumerate usernames across many websites](https://whatsmyname.app/)
+- [UserSearch: professional username, email and phone research across public and premium data](https://usersearch.com/)
+  Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 
    </div>
    <input
